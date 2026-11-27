@@ -267,14 +267,15 @@ projects:
     repoUrl: "https://github.com/pkdubey/automated_scrapers"
     featured: false
 
-  - name: "TourHMS"
-    description: |
-      Tourism and Hotel Management System with booking engine, 
-      inventory management, and CRM features.
-    tags: ["Python", "Django", "PostgreSQL", "Bootstrap", "Chart.js"]
-    liveUrl: "https://tourhms.softbenderai.tech"
-    repoUrl: "https://github.com/pkdubey/tourhms"
-    featured: false
+- name: "TourHMS - Enterprise Hotel & Property Management System"
+  description: |
+    Full-stack enterprise PMS & ERP featuring end-to-end reservation lifecycles, 
+    automated front-desk check-in/out, multi-room allocation, Restaurant POS with live KOT, 
+    banquet event booking, financial ledgers, and dynamic GST-compliant tax invoicing.
+  tags: ["React.js", "Django REST Framework", "Python", "MySQL", "Tailwind CSS", "TanStack Query", "Redis"]
+  liveUrl: "https://tourhms.softbenderai.tech"
+  repoUrl: "https://github.com/pkdubey/tourhms"
+  featured: true
     
   - name: "Restaurant Accounts"
     description: |
