@@ -54,7 +54,7 @@ social:
   github:   "https://github.com/pkdubey"
   linkedin: "https://linkedin.com/in/pavan-kumar-dubey"
   twitter:  "https://x.com/dubeypavankr"
-  website:  "https://softbenderai.cloud"
+  website:  "https://softbenderai.tech"
 
 # ── About ──────────────────────────────────────────────────────────────
 about: |
@@ -272,9 +272,53 @@ projects:
       Tourism and Hotel Management System with booking engine, 
       inventory management, and CRM features.
     tags: ["Python", "Django", "PostgreSQL", "Bootstrap", "Chart.js"]
-    liveUrl: "https://tourhms.softbenderai.cloud"
+    liveUrl: "https://tourhms.softbenderai.tech"
     repoUrl: "https://github.com/pkdubey/tourhms"
     featured: false
+    
+  - name: "Restaurant Accounts"
+    description: |
+      Enterprise offline Point-of-Sale (POS) and Tally-style double-entry accounting 
+      suite for restaurants. Features 80mm/A4 thermal printing, table & KOT workflows, 
+      raw material inventory inwarding, automated GST filing (GSTR-1/3B/9), and 
+      cryptographically signed RSA-PSS offline licensing with tamper protection.
+    tags: ["Python", "Flask", "SQLite", "JavaScript", "PyInstaller", "Cryptography", "Chart.js"]
+    liveUrl: "https://softbenderai.tech"
+    repoUrl: "https://github.com/pkdubey/restaurant-accounts-app"
+    featured: true
+    
+  - name: "DxLabCare"
+    description: |
+      Enterprise Multi-Tenant Laboratory Information Management System (LIMS) 
+      featuring automated patient registration, qualitative & quantitative test 
+      result entry, pixel-perfect dual-mode A4 PDF report generation (digital & 
+      letterhead), billing, and interactive AI lab assistant.
+    tags: ["Python", "Django", "React", "MySQL", "Tailwind CSS", "REST API"]
+    liveUrl: "https://dlc.softbenderai.tech"
+    repoUrl: "https://github.com/pkdubey/dxlabcare"
+    featured: true
+
+  - name: "DxLabCare Enterprise"
+    description: |
+      100% Offline Autonomous Healthcare & LIMS Suite with OPD Token Queue, 
+      Pathology LIMS (546+ tests, AI CDSS & Levey-Jennings QC), Radiology PACS Viewer, 
+      IPD Bed Matrix, Pharmacy POS with FEFO expiry, Tally Double-Entry GST Accounting, 
+      and 2048-bit RSA-PSS signed desktop tier licensing with machine HWID binding.
+    tags: ["Python", "Flask", "React", "SQLite (WAL)", "Tailwind CSS", "ReportLab", "Cryptography (RSA-PSS)"]
+    liveUrl: "https://softbenderai.tech"
+    repoUrl: "https://github.com/pkdubey/dxlabcare-offline"
+    featured: true
+    
+  - name: "VaultBooks"
+    description: |
+      Enterprise-grade Accounting & ERP desktop suite featuring double-entry bookkeeping,
+      multi-godown inventory, GST compliance (GSTR-1/3B/9, e-Invoice, e-Way Bill),
+      connected banking Auto-BRS, MCA-compliant Audit Trail, and vendor-only RSA-4096 
+      cryptographic hardware-locked licensing.
+    tags: ["Python", "FastAPI", "React", "TypeScript", "Tailwind CSS", "SQLite", "Cryptography", "PyInstaller"]
+    liveUrl: "https://softbenderai.tech"
+    repoUrl: "https://github.com/pkdubey/vaultbooks"
+    featured: true
 
 # ── Education ──────────────────────────────────────────────────────────
 education:
